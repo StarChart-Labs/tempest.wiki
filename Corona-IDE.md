@@ -2,6 +2,7 @@
 - When we do our plugin-approval process, we gonna have an estimated wait time thing, because this GitHub approval wait is killing me
 -  When plug-ins are a thing, have a site where submissions can be made for review to get an "official" seal of approval. Allows Corone devs to review, point out better uses of Api or places which will harm the overall performance of the app, as well as best practices both technically and ease-of-use integration with UI controls way
 - Maybe when external things generate IDE files, have an IDE file specifying certain global-IDE things to do (activate views, etc) that the IDE reads, and attempts to setup. If conflict, prompt user. Once complete, delete import file. Allows per-import actions (things like setting settings for common views to certain things, etc). ONLY prompt for conflicting things - if user hasn't set anything yet, it isn't a conflict. Also have record of what was done somewhere so user is aware of what happened
+- when we put together resources for plug-in development, I want to provide "test workspaces" for them to test against, including HUGE ones, tiny ones, wierd ones, etc - basically make it as easy to write and test good plug-ins as possible
 
 
 Meta views in Corona - allow overlaying of meta-data on an editor.
