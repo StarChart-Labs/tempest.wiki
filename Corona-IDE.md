@@ -1,2 +1,3 @@
 - Search result idea: Have direct results and "less confident" results, to diff between "definately a match" (references search) and possible matches in things like XML and Gradle files where the system has less insight
 - When we do our plugin-approval process, we gonna have an estimated wait time thing, because this GitHub approval wait is killing me
+-  When plug-ins are a thing, have a site where submissions can be made for review to get an "official" seal of approval. Allows Corone devs to review, point out better uses of Api or places which will harm the overall performance of the app, as well as best practices both technically and ease-of-use integration with UI controls way
