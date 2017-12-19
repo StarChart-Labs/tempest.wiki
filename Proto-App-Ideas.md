@@ -6,3 +6,4 @@
 - Idea: CI jumpstart. Choose ci system, common tools, it generates the initial .travis.yml our whatever file
 - Future idea: PR enhancer that split changes into "API changes" and "Impl" changes. Add changes listed like release notes - added, removed, changed - with changed having links to the impl changes. Private methods added/altered/removed listed by class at bottom of API change list
 -  API app thingy (semantic version violation detection), we should investigate not only a good UI for showing the APIs (and what violates), but perhaps UI for better exploring APIs. For example, instead of navigation like Eclipse package view, treat more like REST linked APIs - show where return of a method can be used, and where inputs of a method can be retrieved (ex: createProject returns project, which can be used in updateProject, etc)
+- tool to find existing tools/solutions
