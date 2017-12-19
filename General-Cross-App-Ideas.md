@@ -1,1 +1,2 @@
 - When issuing API tokens for our APIs, have a limited number of "high capacity" tokens with a higher request limit per user, and any beyond that use a lower limit
+- Idea expanding upon "we should have a feedback mechanism" - design borrowing the "inbox" idea from waffle, then allow moving to high-level categories, and then more granular (tree) until you end up with groupings of feedback asking for the same/similar thing
