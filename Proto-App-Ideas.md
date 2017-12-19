@@ -3,3 +3,4 @@
 - "Forkable" - install on repo. If person forks and installs on fork, keeps matching branches up to date, allows clearing all but default branch on fork when first installed
 - Community Management - use GitHub teams to give people a sense of their level on contribution - relevant as many projects have requirements or guidelines on how to work your way to contributor status. Maybe a UI which lets you define your guidelines and automatically notifies you for approval to move someone when they meet the criteria for a level
 - App idea for later consideration: standardized location and format/APIs for release notes for OSS projects. Possibly include features to parse/import a file you started with, and include ways to automate their construction and finalization for a release
+- Idea: CI jumpstart. Choose ci system, common tools, it generates the initial .travis.yml our whatever file
