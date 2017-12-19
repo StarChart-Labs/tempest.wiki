@@ -1,1 +1,2 @@
 - No issue mentioned in PR description? Add a little thingy like Heroku does with a button "There is no issue associated with this PR. Create One?"
+- Centralized dashboard to monitor across all our applications - use statistics, error reporting, feedback, links to things like google analytics and whatever new-relic-like monitoring we use, etc
