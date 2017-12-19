@@ -1,0 +1,1 @@
+- When issuing API tokens for our APIs, have a limited number of "high capacity" tokens with a higher request limit per user, and any beyond that use a lower limit
