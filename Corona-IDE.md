@@ -1,1 +1,2 @@
 - Search result idea: Have direct results and "less confident" results, to diff between "definately a match" (references search) and possible matches in things like XML and Gradle files where the system has less insight
+- When we do our plugin-approval process, we gonna have an estimated wait time thing, because this GitHub approval wait is killing me
