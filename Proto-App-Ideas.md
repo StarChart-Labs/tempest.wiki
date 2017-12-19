@@ -1,2 +1,4 @@
 - No issue mentioned in PR description? Add a little thingy like Heroku does with a button "There is no issue associated with this PR. Create One?"
 - Centralized dashboard to monitor across all our applications - use statistics, error reporting, feedback, links to things like google analytics and whatever new-relic-like monitoring we use, etc
+- "Forkable" - install on repo. If person forks and installs on fork, keeps matching branches up to date, allows clearing all but default branch on fork when first installed
+- Community Management - use GitHub teams to give people a sense of their level on contribution - relevant as many projects have requirements or guidelines on how to work your way to contributor status. Maybe a UI which lets you define your guidelines and automatically notifies you for approval to move someone when they meet the criteria for a level
