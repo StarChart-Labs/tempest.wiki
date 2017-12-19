@@ -1,0 +1,1 @@
+- Search result idea: Have direct results and "less confident" results, to diff between "definately a match" (references search) and possible matches in things like XML and Gradle files where the system has less insight
