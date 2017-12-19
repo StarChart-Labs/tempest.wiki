@@ -1,0 +1,1 @@
+- No issue mentioned in PR description? Add a little thingy like Heroku does with a button "There is no issue associated with this PR. Create One?"
