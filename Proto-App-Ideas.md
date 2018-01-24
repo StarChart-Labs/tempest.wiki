@@ -8,3 +8,4 @@
 -  API app thingy (semantic version violation detection), we should investigate not only a good UI for showing the APIs (and what violates), but perhaps UI for better exploring APIs. For example, instead of navigation like Eclipse package view, treat more like REST linked APIs - show where return of a method can be used, and where inputs of a method can be retrieved (ex: createProject returns project, which can be used in updateProject, etc)
 - tool to find existing tools/solutions
 - Website that acts like Maven Central, but for game mods. Standardizes clients, how things are downloaded, caching, versions. Makes it easier to define modpacks (ex ID: `factorio:<username>:<modname>:<version>`)
+- Tabletop logger with ability to enter text or arbitrary numeric field as playing, generate graphs of amusing stats
