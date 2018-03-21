@@ -11,3 +11,4 @@
 - Website that acts like Maven Central, but for game mods. Standardizes clients, how things are downloaded, caching, versions. Makes it easier to define modpacks (ex ID: `factorio:<username>:<modname>:<version>`)
 - Tabletop logger with ability to enter text or arbitrary numeric field as playing, generate graphs of amusing stats
 - App to abstract handling of clear text credentials on sites which don't support tokens. Add effectively a "token overlay" to allow better practices, proxying calls to that service
+- App to analyze dependencies on compile configuration and other such things, and determine unused (or possibly "should be runtime" dependencies, as well as things relying on transitive dependencies
