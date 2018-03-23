@@ -12,3 +12,4 @@
 - Tabletop logger with ability to enter text or arbitrary numeric field as playing, generate graphs of amusing stats
 - App to abstract handling of clear text credentials on sites which don't support tokens. Add effectively a "token overlay" to allow better practices, proxying calls to that service
 - App to analyze dependencies on compile configuration and other such things, and determine unused (or possibly "should be runtime" dependencies, as well as things relying on transitive dependencies
+- App for setting up projects in GitHub quickly - allow generating of PRs to setup basic project structure (Gradle, etc), add contribution guidelines and other documents from templates, etc
