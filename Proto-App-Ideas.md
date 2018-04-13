@@ -13,3 +13,7 @@
 - App to abstract handling of clear text credentials on sites which don't support tokens. Add effectively a "token overlay" to allow better practices, proxying calls to that service
 - App to analyze dependencies on compile configuration and other such things, and determine unused (or possibly "should be runtime" dependencies, as well as things relying on transitive dependencies
 - App for setting up projects in GitHub quickly - allow generating of PRs to setup basic project structure (Gradle, etc), add contribution guidelines and other documents from templates, etc
+- Issue Tracker with concept of goal dates, state (in progress, etc)
+  - Allow creation of "events" that can block issues (all customers, on X version, version N of another service deployed, etc)
+  - Notifications when tickets become un-blocked
+  - Ability for daily/weekly summary e-mails
