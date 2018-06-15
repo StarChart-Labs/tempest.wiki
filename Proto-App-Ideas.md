@@ -17,3 +17,5 @@
   - Allow creation of "events" that can block issues (all customers, on X version, version N of another service deployed, etc)
   - Notifications when tickets become un-blocked
   - Ability for daily/weekly summary e-mails
+  - Show all workflow states of an issue along the top (or something), and highlight current stage. Put brackets above stages documenting which team(s) own the stage (ex: open, in-progress, resolved (belong to dev), closed (belongs to qa))
+- App to help with construction/editing of checkstyle files
