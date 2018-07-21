@@ -19,3 +19,4 @@
   - Ability for daily/weekly summary e-mails
   - Show all workflow states of an issue along the top (or something), and highlight current stage. Put brackets above stages documenting which team(s) own the stage (ex: open, in-progress, resolved (belong to dev), closed (belongs to qa))
 - App to help with construction/editing of checkstyle files
+- Patreon for OSS - instead of picking money levels, you earn based on overall contributions to project(s) (maybe allow providers to set rewards - you gave us 5 contributions, here's a sticker! 50? You've been granted access to the X GitHub team! 1000? After founder review, you may be invited to become a full contributor and take a leadership role!)
