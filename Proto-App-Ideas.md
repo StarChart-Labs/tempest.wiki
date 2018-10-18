@@ -21,3 +21,4 @@
   - Have "questions" section separate from issues, billed as "ask questions about how we implemented X, etc" to promote learning from what we did
 - App to help with construction/editing of checkstyle files
 - Patreon for OSS - instead of picking money levels, you earn based on overall contributions to project(s) (maybe allow providers to set rewards - you gave us 5 contributions, here's a sticker! 50? You've been granted access to the X GitHub team! 1000? After founder review, you may be invited to become a full contributor and take a leadership role!)
+- App which allows upload of dungeon level maps, and independent addition from map author or others for monsters to populate it with for various systems, or different setups within the same system
