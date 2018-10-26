@@ -23,3 +23,4 @@
 - Patreon for OSS - instead of picking money levels, you earn based on overall contributions to project(s) (maybe allow providers to set rewards - you gave us 5 contributions, here's a sticker! 50? You've been granted access to the X GitHub team! 1000? After founder review, you may be invited to become a full contributor and take a leadership role!)
 - App which allows upload of dungeon level maps, and independent addition from map author or others for monsters to populate it with for various systems, or different setups within the same system
 - Character (PC or NPC) story/concept tracker
+- App where a user can log and and request automated creation of issues (and some PRs?) to guide them through publishing their project on an associated forge (npm, maven central, etc). Part of the setup app?
