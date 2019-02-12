@@ -24,3 +24,4 @@
 - App which allows upload of dungeon level maps, and independent addition from map author or others for monsters to populate it with for various systems, or different setups within the same system
 - Character (PC or NPC) story/concept tracker
 - App where a user can log and and request automated creation of issues (and some PRs?) to guide them through publishing their project on an associated forge (npm, maven central, etc). Part of the setup app?
+- Searchable RPG DB with filters (genre, player numbers), and possibly link to podcasts (including things like people making it with outside the norm, like the one that makes certain things 1 on 1) - Jeff Stormer of podcast party of one might be interested if it became a thing per comment at unplugged
